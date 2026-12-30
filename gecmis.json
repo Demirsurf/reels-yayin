@@ -81,6 +81,16 @@
       "espri": "yok; kanca: Firtina basladi. Yaris iptal edilmedi.",
       "seslendirme": true,
       "ses": "Gemini sesi, ozgun orkestra muzigi, CC0 efektler"
+    },
+    {
+      "dosya": "10-f101-besinci-sampiyonluk.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-12",
+      "kaynak": "3A316FD2 (F101, Japonya GP)",
+      "sahneler": "4 kupa yetmedi; Japonya GP bitis, kursu, gazete, 5. dunya sampiyonlugu",
+      "espri": "4 kupa yetmedi; Japonya GP bitis, kursu, gazete, 5. dunya sampiyonlugu",
+      "seslendirme": false,
+      "not": "Kullanici dogal ses kaydi gonderirse seslendirilecek"
     }
   ]
 }
