@@ -77,4 +77,5 @@ def main(tarif, out):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, *au, '-filter_complex', fc, '-map', '[v]', '-map', f'{2*n}:a',
             '-af', f'afade=t=out:st={D-.5}:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100', '-c:v', 'libx264', '-crf', '19',
             '-c:a', 'aac', '-b:a', '192k', '-t', str(D), '-movflags', '+faststart', out], check=True)
-main(*sys.argv[1:])
+if __name__ == '__main__':
+    main(*sys.argv[1:])

@@ -7,14 +7,16 @@
       "yayin": "2026-12-31",
       "kaynak": "191ca16a",
       "sahneler": "36.7-47.2",
-      "espri": "Trafik varsa ustunden gec"
+      "espri": "Trafik varsa ustunden gec",
+      "seslendirme": true
     },
     {
       "dosya": "01-f101-duvardan-sampiyonluga.mp4",
       "oyun": "F101",
       "yayin": "2027-01-01",
       "kaynak": "ekran goruntuleri",
-      "espri": "Sezonu duvarda actim, sampiyon bitirdim"
+      "espri": "Sezonu duvarda actim, sampiyon bitirdim",
+      "seslendirme": true
     },
     {
       "dosya": "04-surf-annem-5e-kadar.mp4",
@@ -22,7 +24,8 @@
       "yayin": "2027-01-04",
       "kaynak": "191ca16a",
       "sahneler": "0.8-12.9",
-      "espri": "Annem 5'e kadar sayiyor, terlik"
+      "espri": "Annem 5'e kadar sayiyor, terlik",
+      "seslendirme": true
     },
     {
       "dosya": "03-surf-hafif-ruzgar.mp4",
@@ -30,7 +33,8 @@
       "yayin": "2027-01-06",
       "kaynak": "191ca16a",
       "sahneler": "20.1-34.1",
-      "espri": "Hava durumu hafif ruzgar"
+      "espri": "Hava durumu hafif ruzgar",
+      "seslendirme": true
     },
     {
       "dosya": "05-f101-sampiyon-diskalifiye.mp4",
@@ -38,7 +42,8 @@
       "yayin": "2027-01-05",
       "kaynak": "ScreenRecording_12-30-2026 22-42-37_1",
       "sahneler": "0.1-5.3, 35.0-38.4, 43.3-50.2",
-      "espri": "4 kez sampiyon, yaris baslamadan diskalifiye"
+      "espri": "4 kez sampiyon, yaris baslamadan diskalifiye",
+      "seslendirme": true
     },
     {
       "dosya": "06-f101-22den-1e.mp4",
@@ -46,7 +51,8 @@
       "yayin": "kullanici kendisi paylasacak, PLANLAMA",
       "kaynak": "3A316FD2 (F101, Japonya GP)",
       "sahneler": "3.0-4.4, 11.4-15.3, 22.3-32.1",
-      "espri": "22. siradan 1.lige, size de gecmis olsun"
+      "espri": "22. siradan 1.lige, size de gecmis olsun",
+      "seslendirme": true
     },
     {
       "dosya": "08-f101-sabreden-sampiyon.mp4",
@@ -54,7 +60,8 @@
       "yayin": "2027-01-07",
       "kaynak": "3A316FD2 (F101, Japonya GP)",
       "sahneler": "6.4-12.95, 34.2-36.9",
-      "espri": "Gecen yaris erken bastim, bu sefer bekliyorum"
+      "espri": "Gecen yaris erken bastim, bu sefer bekliyorum",
+      "seslendirme": true
     },
     {
       "dosya": "07-f101-ufak-bir-temas.mp4",
@@ -62,7 +69,8 @@
       "yayin": "2027-01-08",
       "kaynak": "3A316FD2 (F101, Japonya GP)",
       "sahneler": "14.55-21.9, 32.75-33.35",
-      "espri": "Ufak bir temas, gazete rakip tanimadi"
+      "espri": "Ufak bir temas, gazete rakip tanimadi",
+      "seslendirme": true
     }
   ]
 }
