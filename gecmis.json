@@ -1,0 +1,44 @@
+{
+  "aciklama": "Yayinlanan ve planlanan Reels gecmisi. Ayni sahne ya da espri tekrar kullanilmaz.",
+  "videolar": [
+    {
+      "dosya": "02-surf-trafik-varsa-ustunden-gec.mp4",
+      "oyun": "The Surf Master",
+      "yayin": "2026-12-31",
+      "kaynak": "191ca16a",
+      "sahneler": "36.7-47.2",
+      "espri": "Trafik varsa ustunden gec"
+    },
+    {
+      "dosya": "01-f101-duvardan-sampiyonluga.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-01",
+      "kaynak": "ekran goruntuleri",
+      "espri": "Sezonu duvarda actim, sampiyon bitirdim"
+    },
+    {
+      "dosya": "04-surf-annem-5e-kadar.mp4",
+      "oyun": "The Surf Master",
+      "yayin": "2027-01-04",
+      "kaynak": "191ca16a",
+      "sahneler": "0.8-12.9",
+      "espri": "Annem 5'e kadar sayiyor, terlik"
+    },
+    {
+      "dosya": "03-surf-hafif-ruzgar.mp4",
+      "oyun": "The Surf Master",
+      "yayin": "2027-01-06",
+      "kaynak": "191ca16a",
+      "sahneler": "20.1-34.1",
+      "espri": "Hava durumu hafif ruzgar"
+    },
+    {
+      "dosya": "05-f101-sampiyon-diskalifiye.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-05",
+      "kaynak": "ScreenRecording_12-30-2026 22-42-37_1",
+      "sahneler": "0.1-5.3, 35.0-38.4, 43.3-50.2",
+      "espri": "4 kez sampiyon, yaris baslamadan diskalifiye"
+    }
+  ]
+}
