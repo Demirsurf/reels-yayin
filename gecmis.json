@@ -39,6 +39,30 @@
       "kaynak": "ScreenRecording_12-30-2026 22-42-37_1",
       "sahneler": "0.1-5.3, 35.0-38.4, 43.3-50.2",
       "espri": "4 kez sampiyon, yaris baslamadan diskalifiye"
+    },
+    {
+      "dosya": "06-f101-22den-1e.mp4",
+      "oyun": "F101",
+      "yayin": "kullanici kendisi paylasacak, PLANLAMA",
+      "kaynak": "3A316FD2 (F101, Japonya GP)",
+      "sahneler": "3.0-4.4, 11.4-15.3, 22.3-32.1",
+      "espri": "22. siradan 1.lige, size de gecmis olsun"
+    },
+    {
+      "dosya": "08-f101-sabreden-sampiyon.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-07",
+      "kaynak": "3A316FD2 (F101, Japonya GP)",
+      "sahneler": "6.4-12.95, 34.2-36.9",
+      "espri": "Gecen yaris erken bastim, bu sefer bekliyorum"
+    },
+    {
+      "dosya": "07-f101-ufak-bir-temas.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-08",
+      "kaynak": "3A316FD2 (F101, Japonya GP)",
+      "sahneler": "14.55-21.9, 32.75-33.35",
+      "espri": "Ufak bir temas, gazete rakip tanimadi"
     }
   ]
 }

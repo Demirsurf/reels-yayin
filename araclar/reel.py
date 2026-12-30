@@ -4,6 +4,7 @@ tarif: {"kaynak": "kayit.mp4", "ses": "muzik" | "orijinal", "ezgi": 0-2, "rozet"
  "duzen": "bant" (yatay kayit: ustte yazi, altta goruntu) | "tam" (dikey kayit: tum ekran),
  "kirp": [genislik, yukseklik, y],           # yalniz "bant", kaynak pikseli, oran 1080:1300
  "yazi_y": 300,                              # yalniz "tam", yazinin ust kenari; her sahnede ayri verilebilir
+ "kirp_y": 60, "rozet_y": 1400,              # istege bagli: "tam" duzeninde ustten kirpma, rozetin yeri
  "sahneler": [{"bas": 1.0, "son": 2.5, "hiz": 1, "x": [[1.0, 600], [2.5, 620]], "yazi": "..."}]}
 "x": [saniye, kirpma merkezinin x pikseli]; "tam" duzeninde gerekmez.  "orijinal" ses yalniz kesintisiz, hiz=1 sahnelerde."""
 import html, json, os, subprocess, sys, tempfile, wave
@@ -26,7 +27,7 @@ def captions(T, d):
         page.append(f'''<style>body{{margin:0;font-family:"Inter Display",Inter,sans-serif;text-align:center}}
 .t{{position:absolute;top:{top}px;left:60px;right:60px;height:215px;display:flex;align-items:center;justify-content:center}}
 .t p{{margin:0;font-weight:800;font-size:88px;line-height:1.12;letter-spacing:-2px;color:#fff;text-wrap:balance;-webkit-text-stroke:14px #0a1420;paint-order:stroke fill}}
-.b{{position:absolute;top:1400px;left:0;right:0}}.b span{{display:inline-block;background:#ff6a1f;color:#fff;font-weight:800;font-size:50px;padding:16px 36px;border-radius:60px}}</style>
+.b{{position:absolute;top:{T.get('rozet_y', 1400)}px;left:0;right:0}}.b span{{display:inline-block;background:#ff6a1f;color:#fff;font-weight:800;font-size:50px;padding:16px 36px;border-radius:60px}}</style>
 <div class=t><p>{t}</p></div>''' + (f'<div class=b><span>{html.escape(b)}</span></div>' if b else ''))
     json.dump(page, open(f'{d}/p.json', 'w'))
     open(f'{d}/p.js', 'w').write('''const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});
@@ -60,7 +61,7 @@ def main(tarif, out):
             a = s['bas']; inp += ['-ss', str(a), '-t', str(s['son'] - a), '-i', src]
             tail = f"setpts=PTS/{s.get('hiz', 1)},fps=30"
             if T['duzen'] == 'tam':
-                fc += f"[{i}:v]setpts=PTS-STARTPTS,{tail},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1[o{i}];"
+                fc += f"[{i}:v]setpts=PTS-STARTPTS,{tail},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:0:'min(ih-1920,{s.get('kirp_y', T.get('kirp_y', '(ih-1920)/2'))})',setsar=1[o{i}];"
             else:
                 w, h, y = T['kirp']; X = s['x']; e = str(X[-1][1])
                 for (t0, x0), (t1, x1) in reversed(list(zip(X, X[1:]))):
