@@ -1,0 +1,20 @@
+{
+  "motor": "oto",
+  "ezgi": 1,
+  "karakterler": {
+    "muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"},
+    "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}
+  },
+  "sahneler": [
+    {"tip": "klip", "kim": "muhendis", "telsiz": true, "duygu": "normal", "soyle": "Yavaşla! Frene bas!", "yazi": "Yavaşla! Frene bas!", "denet": "frene bas", "okuma_hizi": 1.0, "ton": "Yarış mühendisi, telsizde telaşlı", "kaynak": "drive:1hxKW7xy62TZzCtE9pqkLcFw5KnjoJYNq", "bas": 15.4, "kirp": [0, 860, 828, 910]},
+    {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "normal", "soyle": "Fren hangisiydi?", "yazi": "Fren hangisiydi?", "denet": "fren hangisiydi", "okuma_hizi": 1.0, "ton": "Umursamaz, sakin pilot", "ek": 0.35},
+    {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "Soldaki kocaman düğme!", "yazi": "Soldaki KOCAMAN düğme!", "denet": "soldaki", "ton": "Şaşkın, bağırarak", "efektler": [["pop", 0]]},
+    {"tip": "klip", "kim": "pilot", "telsiz": true, "duygu": "rahat", "soyle": "Aa, ben onu süs sanıyordum.", "yazi": "Aa, ben onu süs sanıyordum", "denet": "süs", "ton": "Umursamaz, sakin pilot", "kaynak": "drive:1hxKW7xy62TZzCtE9pqkLcFw5KnjoJYNq", "bas": 25.5, "kirp": [0, 860, 828, 910], "isaret": {"x": 0.125, "y": 0.82, "r": 0.14, "yazi": "SÜS (?)", "bas": 0.5}, "yakinlas": 0.16, "efektler": [["pop", 0.5]]},
+    {"tip": "karakter", "kim": "muhendis", "arka": "pit", "alarm": true, "duygu": "kizgin", "soyle": "Üç yüz otuz beşle giriyorsun!", "yazi": "335'le giriyorsun!", "denet": "giriyorsun", "ton": "Öfkeli, bağırarak", "sarsinti": [0.1, 22], "efektler": [["pat", 0]]},
+    {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Teşekkür ederim.", "yazi": "Teşekkür ederim", "denet": "teşekkür", "ton": "Gururlu, sakin", "ek": 0.4, "efektler": [["ding", 0.1]]},
+    {"tip": "klip", "kim": "muhendis", "telsiz": true, "duygu": "kizgin", "soyle": "Pistin dışına çıktın!", "yazi": "Pistin dışına çıktın!", "denet": "dışına", "ton": "Öfkeli, bağırarak", "kaynak": "drive:1hxKW7xy62TZzCtE9pqkLcFw5KnjoJYNq", "bas": 22.2, "kirp": [0, 860, 828, 910], "sarsinti": [0.3, 24], "efektler": [["lastik", 0.2]]},
+    {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Kestirme.", "yazi": "Kestirme.", "denet": "kestir", "ton": "Çok sakin, kendinden emin", "sure": 1.5, "ek": 0.5},
+    {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "bezgin", "soyle": "Ben istifa ediyorum.", "yazi": "Ben istifa ediyorum.", "denet": "istifa", "ton": "Yorgun, bıkkın", "ek": 0.5, "efektler": [["pat", 0]]},
+    {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Freni sen bul", "sure": 2.4, "efektler": [["vis", 0], ["ding", 0.25]]}
+  ]
+}
