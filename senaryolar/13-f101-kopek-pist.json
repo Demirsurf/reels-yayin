@@ -1,0 +1,17 @@
+{
+ "motor": "oto",
+ "ezgi": 0,
+ "karakterler": {"muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"}, "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}},
+ "sahneler": [
+  {"tip": "klip", "kim": "muhendis", "soyle": "Bu pist neye benziyor?", "yazi": "Bu pist neye benziyor?", "denet": "benziyor", "kaynak": "ham:vegas-gp.mp4", "bas": 0.3, "kirp": [0, 620, 592, 480], "duygu": "normal", "yakinlas": 0.12},
+  {"tip": "kopek", "evre": 0, "kim": "muhendis", "soyle": "Dikkatli bak.", "yazi": "Dikkatli bak...", "denet": "bak", "sure": 1.9, "efektler": [["vis", 0.1]]},
+  {"tip": "kopek", "evre": 1, "kim": "pilot", "soyle": "Köpek bu!", "yazi": "KÖPEK BU!", "denet": "köpek", "sure": 1.7, "efektler": [["pop", 0.05], ["pop", 0.2], ["pop", 0.35]]},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 60.2, "kirp": [0, 470, 592, 650], "yazi": "Şu an burnundayım.", "soyle": "Şu an burnundayım.", "kim": "pilot", "telsiz": true, "denet": "burn", "efektler": [["motor", 0]]},
+  {"tip": "kopek", "evre": 2, "yazi": "HAPŞUUU!", "sure": 1.6, "sarsinti": [0.7, 34], "efektler": [["vis", 0.25], ["pat", 0.7]]},
+  {"tip": "klip", "duygu": "kizgin", "kaynak": "ham:vegas-gp.mp4", "bas": 62.6, "kirp": [0, 470, 592, 650], "yazi": "Nereye gidiyorsun?", "soyle": "Nereye gidiyorsun?", "kim": "muhendis", "telsiz": true, "denet": "nereye gidiyorsun", "sarsinti": [0.1, 24], "efektler": [["lastik", 0.1]]},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Köpeğe mendil almaya.", "yazi": "Köpeğe mendil almaya.", "denet": "mendil almaya", "ek": 0.5, "okuma_hizi": 1.0},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "Çok yaşa!", "yazi": "Çok yaşa!", "denet": "çok yaşa", "ek": 0.45, "sure": 1.4},
+  {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Sence neye benziyor?", "sure": 2.5, "efektler": [["vis", 0], ["ding", 0.25]]}
+ ],
+ "js": ["13-kopek.js"]
+}

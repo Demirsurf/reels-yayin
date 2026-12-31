@@ -1,0 +1,16 @@
+{
+ "motor": "oto",
+ "ezgi": 1,
+ "karakterler": {"muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"}, "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}},
+ "sahneler": [
+  {"tip": "klip", "duygu": "saskin", "kaynak": "ham:vegas-gp.mp4", "bas": 125.0, "kirp": [0, 470, 592, 650], "yazi": "Son sıralardasın, planın ne?", "soyle": "Son sıralardasın, planın ne?", "kim": "muhendis", "telsiz": true, "denet": "planın", "sira": [[0, "P20"]]},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Herkes kaza yapacak.", "yazi": "Herkes kaza yapacak.", "denet": "kaza", "gosterge": "335"},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "kizgin", "soyle": "Bu plan değil ki!", "yazi": "Bu plan değil ki!", "denet": "plan", "efektler": [["pat", 0]]},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 75.4, "kirp": [0, 470, 592, 650], "yazi": "Biri gitti.", "soyle": "Biri gitti.", "kim": "pilot", "telsiz": true, "denet": "gitti", "sure": 1.5, "efektler": [["ding", 0.1]]},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 136.1, "kirp": [0, 470, 592, 650], "yazi": "Biri daha gitti.", "soyle": "Biri daha gitti.", "kim": "pilot", "telsiz": true, "denet": "daha gitti", "hiz": 0.8, "sure": 1.5, "efektler": [["ding", 0.1]]},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "İnanmıyorum, işe yarıyor!", "yazi": "İnanmıyorum, işe yarıyor!", "denet": "inanmıyorum"},
+  {"tip": "klip", "duygu": "kizgin", "kaynak": "ham:vegas-gp.mp4", "bas": 137.25, "kirp": [0, 470, 592, 650], "yazi": "Sen de kaza yaptın!", "soyle": "Sen de kaza yaptın!", "kim": "muhendis", "telsiz": true, "denet": "kaza", "hiz": 0.7, "sarsinti": [0.3, 30], "efektler": [["lastik", 0], ["pat", 0.5]], "sure": 1.6},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Herkes dedim ya.", "yazi": "Herkes dedim ya.", "denet": "herkes", "gosterge": "0", "dur": true, "ek": 0.6},
+  {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Senin yarış planın ne?", "sure": 2.5, "efektler": [["vis", 0], ["ding", 0.25]]}
+ ]
+}

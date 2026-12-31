@@ -1,0 +1,15 @@
+{
+ "motor": "oto",
+ "ezgi": 2,
+ "karakterler": {"muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"}, "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}},
+ "sahneler": [
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 87.0, "kirp": [0, 470, 592, 650], "yazi": "Birincisin, böyle devam et!", "soyle": "Birincisin, böyle devam et!", "kim": "muhendis", "telsiz": true, "denet": "devam", "sira": [[0, "P1"]]},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Ben bir mola vereyim.", "yazi": "Ben bir mola vereyim.", "denet": "mola vereyim"},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "Lastik sadece yüzde beş aşınmış!", "yazi": "Lastik sadece %5 aşınmış!", "denet": "aşınmış"},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 101.7, "kirp": [0, 440, 592, 650], "yazi": "Yağına da bir bakın.", "soyle": "Yağına da bir bakın.", "kim": "pilot", "telsiz": true, "denet": "da bir bakın", "efektler": [["pop", 0.1]], "ek": 0.4},
+  {"tip": "klip", "duygu": "kizgin", "kaynak": "ham:vegas-gp.mp4", "bas": 105.0, "kirp": [0, 440, 592, 650], "yazi": "Herkes geçti, herkes!", "soyle": "Herkes geçti, herkes!", "kim": "muhendis", "telsiz": true, "denet": "herkes", "hiz": 3.6, "sure": 2.8, "sira": [[0, "P4"], [0.28, "P5"], [0.55, "P7"], [0.83, "P8"], [1.11, "P9"], [1.67, "P11"], [1.94, "P15"], [2.2, "P20"]], "efektler": [["vis", 0], ["vis", 0.7], ["vis", 1.4], ["pat", 2.2]]},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "kizgin", "soyle": "Birinciydin, yirminci oldun!", "yazi": "Birinciydin, yirminci oldun!", "denet": "yirminci oldu", "alarm": true, "sarsinti": [0.1, 22], "efektler": [["pat", 0]]},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Ama lastikler yeni.", "yazi": "Ama lastikler yeni.", "denet": "lastikler yeni", "ek": 0.55, "gosterge": "60"},
+  {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Sen pite girer miydin?", "sure": 2.5, "efektler": [["vis", 0], ["ding", 0.25]]}
+ ]
+}

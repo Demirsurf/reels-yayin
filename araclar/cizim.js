@@ -78,8 +78,8 @@ ARKA.deniz = (s, t) => { const g = c.createLinearGradient(0, 0, 0, 1100); g.addC
 
 // Tek karakter tam ekran konusur
 TIP.karakter = (s, t, L) => {
-  const K = T_(s), g = yay(t / .32), ag = agiz(s, t), z = 1 + t / L * .06; c.save(); c.translate(540, 1000); c.scale(z, z); c.translate(-540, -1000); (ARKA[s.arka || 'sade'])(s, t); c.restore();
-  const tit = s.arka == 'kokpit' ? Math.sin(t * 70) * 3 : 0; don(540 + tit, lerp(2300, 1180, g), 1.36 * z, 0, () => karakter(s.arka == 'kokpit' ? { ...K, numara: '' } : K, s.duygu || 'normal', ag, t));
+  const K = T_(s), g = yay(t / .32), ag = agiz(s, t), z = 1 + t / L * .06; c.save(); c.translate(540, 1000); c.scale(z, z); c.translate(-540, -1000); (ARKA[s.arka || 'sade'])(s, s.dur ? 0 : t); c.restore();
+  const tit = s.arka == 'kokpit' && !s.dur ? Math.sin(t * 70) * 3 : 0; don(540 + tit, lerp(2300, 1180, g), 1.36 * z, 0, () => karakter(s.arka == 'kokpit' ? { ...K, numara: '' } : K, s.duygu || 'normal', ag, t));
   if (s.arka == 'kokpit') don(540, lerp(2500, 1800, g) + tit * 2, 1.25, Math.sin(t * 3) * .12, () => { rr(-290, -120, 580, 250, 90, '#1d2632', 13); rr(-120, -84, 240, 130, 18, '#0b1a12', 8); font(84, 900); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#3ddc84'; c.fillText(s.gosterge || '335', 0, -16); for (const y of [-1, 1]) { el(y * 205, -40, 30, 30, y < 0 ? '#e3222c' : '#ffb02e', 8); el(y * 292, 20, 52, 92, '#f0b98d', 0); rr(y * 300 - 52, -70, 104, 180, 44, K.renk || TURUNCU, 12) } });
   altyazi(s, t, { x: 540, y: 400, w: 900, boy: 104 });
 };
@@ -93,6 +93,8 @@ TIP.klip = (s, t, L, im) => {
         const a = i.aci ?? -.9, d = r + 40 + Math.abs(Math.sin(t * 7)) * 34; don(X + Math.cos(a) * d, Y + Math.sin(a) * d, q * 1.25, a, () => yol('M0 0 L70 -58 L70 -26 L170 -26 L170 26 L70 26 L70 58Z', '#ffd23e', 12));
         if (i.yazi) { font(66, 900); c.textAlign = 'center'; c.textBaseline = 'middle'; const tx = X + Math.cos(a) * (d + 300), ty = Y + Math.sin(a) * (d + 270); c.lineWidth = 16; c.lineJoin = 'round'; c.strokeStyle = CIZGI; c.strokeText(i.yazi, tx, ty); c.fillStyle = '#ffd23e'; c.fillText(i.yazi, tx, ty) } } }
     c.restore() }
+  if (s.sira) { const a = s.sira.filter(q => q[0] <= t).pop() || s.sira[0], ilk = s.sira[0] == a, o = ilk ? 1 : 1 + .45 * (1 - yum((t - a[0]) / .22)), n = +a[1].slice(1);   // yaris sirasi rozeti
+    don(880, y + 95, g * o, 0, () => { rr(-130, -72, 260, 144, 34, n == 1 ? '#ffd23e' : n > 9 ? '#e3222c' : '#fff', 12); font(104, 900); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = n > 9 ? '#fff' : CIZGI; c.fillText(a[1], 0, 5) }) }
   if (s.kim) { const K = T_(s), ag = agiz(s, t), p = yum(t / .25); c.save(); c.translate((1 - p) * -1000, 0); rr(40, 225, 1000, 262, 40, '#101c2b', 10); c.save(); rr(40, 225, 250, 262, [40, 0, 0, 40], K.renk || TURUNCU); c.clip(); don(165, 432, .52, 0, () => karakter(K, s.duygu || 'normal', ag, t)); c.restore();
     font(34, 800); c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillStyle = '#ffb02e'; c.fillText(K.ad || '', 324, 266); for (let i = 0; i < 22; i++) { const v = 6 + (s.agiz.length ? ag : 0) * 34 * (.4 + .6 * Math.abs(Math.sin(i * 1.7 + t * 17))); c.fillStyle = 'rgba(255,255,255,.6)'; c.fillRect(740 + i * 12, 266 - v / 2, 6, v) }
     altyazi(s, t, { x: 324, y: 385, w: 685, boy: 74, hiza: 'sol' }); c.restore() } else altyazi(s, t, { x: 540, y: 370, w: 940, boy: 92 });

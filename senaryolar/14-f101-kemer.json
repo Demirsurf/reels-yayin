@@ -1,0 +1,16 @@
+{
+ "motor": "oto",
+ "ezgi": 1,
+ "karakterler": {"muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"}, "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}},
+ "sahneler": [
+  {"tip": "klip", "duygu": "normal", "kaynak": "ham:vegas-gp.mp4", "bas": 40.4, "kirp": [0, 470, 592, 650], "yazi": "Işıklar yandı, bas!", "soyle": "Işıklar yandı, bas!", "kim": "muhendis", "telsiz": true, "denet": "yandı"},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "normal", "soyle": "Bir saniye, kemerimi takıyorum.", "yazi": "Bir saniye, kemerimi takıyorum.", "denet": "kemer", "gosterge": "0", "dur": true},
+  {"tip": "klip", "duygu": "saskin", "kaynak": "ham:vegas-gp.mp4", "bas": 41.75, "kirp": [0, 470, 592, 650], "yazi": "Herkes seni geçiyor!", "soyle": "Herkes seni geçiyor!", "kim": "muhendis", "telsiz": true, "denet": "geçiyor", "sure": 1.9, "sira": [[0, "P1"], [0.45, "P2"], [1.0, "P3"], [1.42, "P4"]], "efektler": [["motor", 0]]},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Acele işe şeytan karışır.", "yazi": "Acele işe şeytan karışır.", "denet": "şeytan", "gosterge": "0", "dur": true},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "kizgin", "soyle": "Beşinci sıradasın, haydi!", "yazi": "Beşinci sıradasın, haydi!", "denet": "sıradasın", "alarm": true, "sarsinti": [0.1, 22], "efektler": [["pat", 0]]},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 44.5, "kirp": [0, 470, 592, 650], "yazi": "Tamam, taktım. İzle!", "soyle": "Tamam, taktım. İzle!", "kim": "pilot", "telsiz": true, "denet": "izle", "hiz": 1.4, "sure": 2.5, "sira": [[0, "P5"], [0.2, "P4"], [0.5, "P3"], [1.75, "P2"], [2.05, "P1"]], "efektler": [["motor", 0.1], ["ding", 2.0]]},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "Birinci oldun!", "yazi": "Birinci oldun!", "denet": "birinci"},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "Gördün mü? Önce emniyet.", "yazi": "Gördün mü? Önce emniyet.", "denet": "önce emniyet", "ek": 0.5},
+  {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Kemerini tak, gel", "sure": 2.5, "efektler": [["vis", 0], ["ding", 0.25]]}
+ ]
+}

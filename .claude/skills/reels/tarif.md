@@ -26,8 +26,8 @@
 | `gecis` | `yok`: beyaz geçiş parlamasını kapatır |
 
 ## Tipe özel
-- **karakter**: `arka` = `sade` (`renk1`, `renk2`) | `pit` (`alarm`) | `kokpit` (`gosterge`) | `deniz`.
-- **klip**: `kaynak` (`drive:<kimlik>` ya da tarif dosyasına göre yol), `bas` (saniye), `hiz`, `kirp` `[x, y, genişlik, yükseklik]` (kaynak pikseli; 10:11 oranı pencereyi doldurur), `yakinlas`, `isaret` `{"x","y","r"` (0-1), `"yazi","bas","aci"}` ok ve halka çizer.
+- **karakter**: `arka` = `sade` (`renk1`, `renk2`) | `pit` (`alarm`) | `kokpit` (`gosterge`; `dur: true` araç duruyor) | `deniz`.
+- **klip**: `kaynak` (`drive:<kimlik>`, sohbete yüklenip `~/.cache/reels-kaynak/` içine kopyalanan kayıt için `ham:<dosya>` ya da tarif dosyasına göre yol), `bas` (saniye), `hiz`, `kirp` `[x, y, genişlik, yükseklik]` (kaynak pikseli; 10:11 oranı pencereyi doldurur), `yakinlas`, `isaret` `{"x","y","r"` (0-1), `"yazi","bas","aci"}` ok ve halka çizer; `sira` `[[0,"P1"],[0.8,"P5"]]` yarış sırası rozeti (kayıttaki gerçek sırayla aynı olmalı).
 - **kapanis**: `ad`, `rozet`, `yazi`, `kim`.
 - **yazi**: `boy`, `arka`.
 

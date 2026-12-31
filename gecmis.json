@@ -111,6 +111,66 @@
       "ses": "piper, telsiz efektli",
       "tur": "animasyon",
       "senaryo": "senaryolar/12-f101-telsiz.json"
+    },
+    {
+      "dosya": "13-f101-kopek-pist.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-01 10:00",
+      "kaynak": "vegas-gp (ScreenRecording_12-31-2026 15-40-50)",
+      "sahneler": "0.3-2, 60.2-61.6, 62.6-64",
+      "espri": "Las Vegas pisti kopege benziyor; kopek hapsirinca pistten cikiyor, mendil almaya",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/13-f101-kopek-pist.json"
+    },
+    {
+      "dosya": "14-f101-kemer.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-02 10:00",
+      "kaynak": "vegas-gp (ScreenRecording_12-31-2026 15-40-50)",
+      "sahneler": "40.4-43.7, 44.5-48",
+      "espri": "Isiklar yandi, pilot kemerini takiyor, sonra birinci oluyor",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/14-f101-kemer.json"
+    },
+    {
+      "dosya": "15-f101-pit.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-03 10:00",
+      "kaynak": "vegas-gp (ScreenRecording_12-31-2026 15-40-50)",
+      "sahneler": "87-89, 101.7-103.5, 105-115",
+      "espri": "Liderken keyfi pit, yirminci oluyor ama lastikler yeni",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/15-f101-pit.json"
+    },
+    {
+      "dosya": "16-f101-turist.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-04 10:00",
+      "kaynak": "vegas-gp (ScreenRecording_12-31-2026 15-40-50)",
+      "sahneler": "25.2-26.6, 28.6-30.5, 85-86.5, 121.4-123",
+      "espri": "Pilot yarista Vegas'i geziyor, mayosu icinde",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/16-f101-turist.json"
+    },
+    {
+      "dosya": "17-f101-plan.mp4",
+      "oyun": "F101",
+      "yayin": "2027-01-05 10:00",
+      "kaynak": "vegas-gp (ScreenRecording_12-31-2026 15-40-50)",
+      "sahneler": "75.4-76.9, 125-127, 136.1-138.4",
+      "espri": "Plan: herkes kaza yapacak; kendisi de yapiyor",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/17-f101-plan.json"
     }
   ]
 }

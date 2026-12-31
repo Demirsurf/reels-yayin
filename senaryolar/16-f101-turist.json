@@ -1,0 +1,16 @@
+{
+ "motor": "oto",
+ "ezgi": 0,
+ "karakterler": {"muhendis": {"ad": "MÜHENDİS", "ses": "a", "tur": "kulaklik", "renk": "#c8202c", "sakal": true, "sac": "#4a3326"}, "pilot": {"ad": "PİLOT", "ses": "b", "tur": "kask", "renk": "#e3222c", "numara": "22"}},
+ "sahneler": [
+  {"tip": "klip", "duygu": "saskin", "kaynak": "ham:vegas-gp.mp4", "bas": 25.2, "kirp": [0, 420, 592, 650], "yazi": "Aa, şu küreye bak!", "soyle": "Aa, şu küreye bak!", "kim": "pilot", "telsiz": true, "denet": "küre"},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "kizgin", "soyle": "Yarıştayız, önüne bak!", "yazi": "Yarıştayız, önüne bak!", "denet": "önüne", "efektler": [["pat", 0]]},
+  {"tip": "klip", "duygu": "rahat", "kaynak": "ham:vegas-gp.mp4", "bas": 28.6, "kirp": [0, 420, 592, 650], "yazi": "Bir fotoğraf çekip geliyorum.", "soyle": "Bir fotoğraf çekip geliyorum.", "kim": "pilot", "telsiz": true, "denet": "fotoğraf", "efektler": [["pop", 0.8]]},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "saskin", "soyle": "Sen turist misin?", "yazi": "Sen turist misin?", "denet": "turist"},
+  {"tip": "klip", "duygu": "kizgin", "kaynak": "ham:vegas-gp.mp4", "bas": 121.4, "kirp": [0, 470, 592, 650], "yazi": "Yola bak, yola!", "soyle": "Yola bak, yola!", "kim": "muhendis", "telsiz": true, "denet": "yola", "sarsinti": [0.35, 24], "efektler": [["lastik", 0.2]]},
+  {"tip": "klip", "duygu": "saskin", "kaynak": "ham:vegas-gp.mp4", "bas": 85.0, "kirp": [0, 470, 592, 650], "yazi": "Aa, havuz da varmış!", "soyle": "Aa, havuz da varmış!", "kim": "pilot", "telsiz": true, "denet": "havuz"},
+  {"tip": "karakter", "kim": "muhendis", "arka": "pit", "duygu": "bezgin", "soyle": "Mayonu da getirdin mi?", "yazi": "Mayonu da getirdin mi?", "denet": "getirdin"},
+  {"tip": "karakter", "kim": "pilot", "arka": "kokpit", "duygu": "rahat", "soyle": "İçimde zaten.", "yazi": "İçimde zaten.", "denet": "içimde", "ek": 0.55},
+  {"tip": "kapanis", "kim": "pilot", "duygu": "rahat", "ad": "F101", "rozet": "App Store'da ücretsiz", "yazi": "Sen nereyi gezerdin?", "sure": 2.5, "efektler": [["vis", 0], ["ding", 0.25]]}
+ ]
+}

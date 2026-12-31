@@ -11,6 +11,9 @@ BURA = os.path.dirname(os.path.abspath(__file__)); HAM = os.path.expanduser('~/.
 
 def kaynak(k):
     """'drive:<id>' ise indirir (dosya baglantiyla herkese acik olmali), degilse yolu dondurur."""
+    if k.startswith('ham:'):                          # sohbete yuklenen kayit: once ~/.cache/reels-kaynak icine kopyalanir
+        if not os.path.exists(f'{HAM}/{k[4:]}'): sys.exit(f'Kayit bu makinede yok, {HAM} icine kopyala: {k[4:]}')
+        return f'{HAM}/{k[4:]}'
     if not k.startswith('drive:'): return k
     os.makedirs(HAM, exist_ok=True); p = f'{HAM}/{k[6:]}'
     if not os.path.exists(p):
@@ -86,7 +89,7 @@ def main(tarif, out):
             s = H[i]
             if not s.get('kaynak'): return
             os.mkdir(f'{d}/k{i}'); h = s.get('hiz', 1); x, y, w, b = s['kirp'] if 'kirp' in s else (0, 0, 'iw', 'ih')
-            p = kaynak(s['kaynak']) if s['kaynak'].startswith('drive:') else os.path.join(kok, s['kaynak'])
+            p = kaynak(s['kaynak']) if s['kaynak'].startswith(('drive:', 'ham:')) else os.path.join(kok, s['kaynak'])
             sp.run(['ffmpeg', '-v', 'error', '-ss', str(s['bas']), '-t', str(s['kare']/FPS*h + .2), '-i', p, '-vf', f"setpts=(PTS-STARTPTS)/{h},fps={FPS},crop={w}:{b}:{x}:{y},scale='min(1080,iw*2)':-2:flags=lanczos",
                     '-frames:v', str(s['kare']), '-q:v', '2', f'{d}/k{i}/%d.jpg'], check=True)
             s['klip_kare'] = len(os.listdir(f'{d}/k{i}'))
