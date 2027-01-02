@@ -171,6 +171,18 @@
       "ses": "piper",
       "tur": "animasyon",
       "senaryo": "senaryolar/17-f101-plan.json"
+    },
+    {
+      "dosya": "18-surf-tanitim.mp4",
+      "oyun": "The Surf Master",
+      "yayin": "onay bekliyor",
+      "kaynak": "drive:1xkaDjtEDoKIZRJ03ZoUD3hoEBpu9NDs0",
+      "sahneler": "39.5-43",
+      "espri": "Telefondaki firtinadan sorfcu disari firliyor; 8 Ocak'ta sizlerle",
+      "seslendirme": true,
+      "ses": "piper",
+      "tur": "animasyon",
+      "senaryo": "senaryolar/18-surf-tanitim.json"
     }
   ]
 }

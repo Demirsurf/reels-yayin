@@ -1,0 +1,16 @@
+{
+ "motor": "piper",
+ "ezgi": 0,
+ "muzik_ses": 0.4,
+ "js": ["18-surf.js"],
+ "karakterler": {},
+ "sahneler": [
+  {"tip": "cep", "soyle": "Telefonunda fırtına var!", "yazi": "Telefonunda fırtına var!", "denet": "fırtına var", "okuma_hizi": 1.0, "ek": 0.35, "efektler": [["pat", 0.05], ["vis", 0.3]]},
+  {"tip": "cep", "cik": true, "soyle": "Haydi, atla!", "yazi": "Haydi, atla!", "denet": "atla", "sure": 1.7, "gecis": "yok", "efektler": [["vis", 0], ["pop", 0.1]]},
+  {"tip": "hiz", "soyle": "Rüzgârı yakala!", "yazi": "Rüzgârı yakala!", "denet": "garı yakala", "okuma_hizi": 1.0, "on": 0.35, "sure": 2.4, "efektler": [["vis", 0], ["vis", 1.6]]},
+  {"tip": "ucus", "soyle": "Dalga gelince uç!", "yazi": "Dalga gelince uç!", "denet": "gelince uç", "sure": 2.9, "gecis": "yok", "efektler": [["vis", 0.3], ["pat", 2.6]]},
+  {"tip": "kanat", "degis": 1.0, "soyle": "İster sörf yap, ister kanat aç.", "yazi": "İster sörf yap, ister kanat aç.", "denet": "kanat aç", "okuma_hizi": 1.0, "sure": 3.0, "efektler": [["pop", 1.0], ["vis", 1.0]]},
+  {"tip": "gercek", "soyle": "Rakiplerini havadan geç.", "yazi": "Rakiplerini havadan geç.", "denet": "havadan geç", "okuma_hizi": 1.0, "sure": 3.4, "ek": 0.5, "kaynak": "drive:1xkaDjtEDoKIZRJ03ZoUD3hoEBpu9NDs0", "bas": 39.5, "kirp": [500, 60, 335, 584], "efektler": [["vis", 0.2]]},
+  {"tip": "surfson", "tarih": "8 Ocak'ta sizlerle", "cagri": 3.3, "soyle": "Sörf Mastır, sekiz Ocakta sizlerle! Takip et!", "denet": "ocakta sizlerle", "sure": 4.9, "efektler": [["pat", 0], ["ding", 3.3]]}
+ ]
+}
