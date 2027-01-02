@@ -1,0 +1,15 @@
+{"sounds":[
+{"name":"deniz","want":"waves on a beach, 30 seconds"},
+{"name":"ruzgar","want":"a strong gust of wind"},
+{"name":"kalem","want":"a pencil drawing a line on paper"},
+{"name":"kalem2","want":"a pencil writing on paper","seed":1},
+{"name":"whoosh","want":"a whoosh for a transition"},
+{"name":"swish","want":"a soft short swoosh","seed":1},
+{"name":"pop","want":"a cork pop"},
+{"name":"splash","want":"a splash in water"},
+{"name":"splash2","want":"a big water splash","seed":1},
+{"name":"vur","want":"a soft low thump"},
+{"name":"damga","want":"a rubber stamp on paper"},
+{"name":"ding","want":"a success chime on a marimba"},
+{"name":"kumas","want":"a sail flapping cloth"},
+{"name":"sayfa","want":"a page turning"}]}

@@ -1,0 +1,223 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "deniz",
+   "file": "deniz.wav",
+   "files": [
+    "deniz.wav"
+   ],
+   "sound": "waves/sand",
+   "dur_s": 30.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "ruzgar",
+   "file": "ruzgar.wav",
+   "files": [
+    "ruzgar.wav"
+   ],
+   "sound": "wind/open",
+   "dur_s": 12.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "kalem",
+   "file": "kalem.wav",
+   "files": [
+    "kalem.wav"
+   ],
+   "sound": "pencil/write",
+   "dur_s": 3.05,
+   "lufs_max": -14.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 3,
+    "recording": "recording 3 of 3"
+   }
+  },
+  {
+   "name": "kalem2",
+   "file": "kalem2.wav",
+   "files": [
+    "kalem2.wav"
+   ],
+   "sound": "pencil/write",
+   "dur_s": 2.76,
+   "lufs_max": -21.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "whoosh",
+   "file": "whoosh.wav",
+   "files": [
+    "whoosh.wav"
+   ],
+   "sound": "whoosh/sweep",
+   "dur_s": 0.422,
+   "lufs_max": -15.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "swish",
+   "file": "swish.wav",
+   "files": [
+    "swish.wav"
+   ],
+   "sound": "whoosh/soft",
+   "dur_s": 0.375,
+   "lufs_max": -20.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "pop",
+   "file": "pop.wav",
+   "files": [
+    "pop.wav"
+   ],
+   "sound": "cork/bottle",
+   "dur_s": 0.649,
+   "lufs_max": -20.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "splash",
+   "file": "splash.wav",
+   "files": [
+    "splash.wav"
+   ],
+   "sound": "splash/plunge",
+   "dur_s": 0.672,
+   "lufs_max": -17.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "splash2",
+   "file": "splash2.wav",
+   "files": [
+    "splash2.wav"
+   ],
+   "sound": "splash/big",
+   "dur_s": 1.514,
+   "lufs_max": -20.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "vur",
+   "file": "vur.wav",
+   "files": [
+    "vur.wav"
+   ],
+   "sound": "thump/soft",
+   "dur_s": 0.087,
+   "lufs_max": -24.7,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 8,
+    "recording": "recording 3 of 8"
+   }
+  },
+  {
+   "name": "damga",
+   "file": "damga.wav",
+   "files": [
+    "damga.wav"
+   ],
+   "sound": "stamp/press",
+   "dur_s": 0.358,
+   "lufs_max": -22.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "ding",
+   "file": "ding.wav",
+   "files": [
+    "ding.wav"
+   ],
+   "sound": "success/rise",
+   "dur_s": 1.846,
+   "lufs_max": -16.7,
+   "loop": false,
+   "ok": true,
+   "pitch": "G4"
+  },
+  {
+   "name": "kumas",
+   "file": "kumas.wav",
+   "files": [
+    "kumas.wav"
+   ],
+   "sound": "cloth/flag",
+   "dur_s": 1.131,
+   "lufs_max": -19.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "sayfa",
+   "file": "sayfa.wav",
+   "files": [
+    "sayfa.wav"
+   ],
+   "sound": "page/turn",
+   "dur_s": 1.112,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  }
+ ]
+}
