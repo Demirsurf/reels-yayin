@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Hand;src:url('node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-ext-400-normal.woff2')}
+@font-face{font-family:Hand;src:url('node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2');unicode-range:U+0000-00FF,U+0131}
+*{margin:0}body{width:1080px;height:1920px;background:#F3EDE4;overflow:hidden}text{font-family:Hand;fill:#1C1B19;text-anchor:middle}</style></head><body>
+<svg id="S" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><script src="maskot.js"></script><script>
+(async()=>{await document.fonts.load('80px Hand','ğüşıöçĞÜŞİÖÇ');
+const L=[['dur','Duruyor'],['goster','Gösteriyor'],['sevin','Seviniyor'],['sas','Şaşırıyor'],['telefon','Telefonda'],['sorf','Sörfte']];
+let h='<text x="540" y="120" font-size="80">Sörfçü: 6 poz</text>';
+L.forEach(([k,n],i)=>{const x=i%2?800:280,y=690+Math.floor(i/2)*555;
+ h+=`<g transform="translate(${k==='sorf'?x-30:x} ${y}) scale(${k==='sorf'?.6:.74})">${k==='sorf'?windsurf():sorfcu(POZ[k])}</g><text x="${x}" y="${y+75}" font-size="46">${n}</text>`;});
+document.getElementById('S').innerHTML=h;window.seek=t=>{};window.ready=true;})();</script></body></html>

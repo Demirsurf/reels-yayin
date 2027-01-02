@@ -1,0 +1,68 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Kodla animasyon şablonu · 1080x1920 · 30 fps
+     Kurallar: tek kâğıt arka plan, en fazla 4 renk, her şey söylendiği kelimede gelir.
+     render.js bu sayfadaki window.seek(t) ile kareleri tek tek çizer. -->
+<style>
+@font-face{font-family:Hand;src:url('node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-ext-400-normal.woff2')}
+@font-face{font-family:Hand;src:url('node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2');unicode-range:U+0000-00FF}
+*{margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F3EDE4}
+#paper{position:absolute;inset:0;background-image:radial-gradient(rgba(120,90,60,.06) 1px,transparent 1.4px);background-size:7px 7px}
+svg{position:absolute;inset:0;width:1080px;height:1920px}
+text{font-family:Hand}
+</style></head><body>
+<div id="paper"></div>
+<svg id="S" viewBox="0 0 1080 1920"></svg>
+<script src="node_modules/roughjs/bundled/rough.js"></script>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+(async()=>{await document.fonts.load('80px Hand','ğüşıöçĞÜŞİÖÇ');
+const NS='http://www.w3.org/2000/svg',S=document.getElementById('S'),rc=rough.svg(S);
+// 4 renk: mürekkep, vurgu, sarı, kâğıt (+ beyaz kart)
+const INK='#1C1B19',ACC='#E8452C',YEL='#F6C64A';
+const tl=gsap.timeline({paused:true});let seed=1;
+const O=(o={})=>Object.assign({stroke:INK,strokeWidth:6,roughness:.6,bowing:.8,seed:seed++},o);
+const G=(p=S)=>{const g=document.createElementNS(NS,'g');p.appendChild(g);return g;};
+const add=(g,n)=>(g.appendChild(n),n);
+// çizgiler önce "çizilir", dolgular sonra belirir
+function draw(g,t0,dur){gsap.set(g,{opacity:0});tl.set(g,{opacity:1},t0);
+  const all=[...g.querySelectorAll('path')];
+  all.filter(p=>p.getAttribute('stroke')==='none').forEach(p=>tl.fromTo(p,{opacity:0},{opacity:1,duration:dur*.7},t0+dur*.2));
+  const ps=all.filter(p=>p.getAttribute('stroke')!=='none');const L=ps.map(p=>p.getTotalLength());const tot=L.reduce((a,b)=>a+b,0)||1;let t=t0;
+  ps.forEach((p,i)=>{const d=dur*L[i]/tot;gsap.set(p,{strokeDasharray:L[i]+2,strokeDashoffset:L[i]+2});tl.to(p,{strokeDashoffset:0,duration:Math.max(.03,d),ease:'none'},t);t+=d;});}
+function txt(g,s,x,y,size,fill=INK,anchor='start'){const t=document.createElementNS(NS,'text');t.textContent=s;
+  Object.entries({x,y,'font-size':size,fill,'text-anchor':anchor}).forEach(([k,v])=>t.setAttribute(k,v));g.appendChild(t);return t;}
+// yazı soldan sağa "yazılıyormuş" gibi açılır
+let cid=0;function write(t,t0,dur){const bb=t.getBBox();const cp=document.createElementNS(NS,'clipPath');cp.id='c'+(cid++);
+  const r=document.createElementNS(NS,'rect');Object.entries({x:bb.x-10,y:bb.y-20,height:bb.height+40,width:0}).forEach(([k,v])=>r.setAttribute(k,v));
+  cp.appendChild(r);S.appendChild(cp);t.setAttribute('clip-path',`url(#${cp.id})`);tl.to(r,{attr:{width:bb.width+20},duration:dur,ease:'none'},t0);}
+function pop(el,t0){const bb=el.getBBox(),o=`${bb.x+bb.width/2} ${bb.y+bb.height/2}`;gsap.set(el,{opacity:0});tl.set(el,{opacity:1},t0);
+  tl.fromTo(el,{scale:0,svgOrigin:o},{scale:1,svgOrigin:o,duration:.35,ease:'back.out(2.5)'},t0);}
+
+/* ---------- KARAKTER: bir kez tanımla, pozları sayılarla ver ---------- */
+// Bunu kendi maskotunla değiştir. Kol açısı bir sayı, göz bir kelime: her videoda aynı görünür.
+function bot(p={}){const P=Object.assign({arm:[-30,30],eyes:'open',y:0},p);const r=a=>a*Math.PI/180;
+  const eye=x=>P.eyes==='happy'?`<path d="M${x-14} 8 Q ${x} -10 ${x+14} 8" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>`:`<ellipse cx="${x}" cy="0" rx="12" ry="18" fill="#fff"/>`;
+  const arm=(sx,a)=>{const ex=sx+Math.sin(r(a))*110,ey=-200+Math.cos(r(a))*110;return `<path d="M${sx} -200 L ${ex} ${ey}" stroke="${INK}" stroke-width="16" stroke-linecap="round"/><circle cx="${ex}" cy="${ey}" r="18" fill="${ACC}" stroke="${INK}" stroke-width="6"/>`;};
+  return `<g transform="translate(0 ${P.y})"><path d="M-30 -110 L -40 0 M 30 -110 L 40 0" stroke="${INK}" stroke-width="16" stroke-linecap="round"/>
+   <rect x="-70" y="-240" width="140" height="140" rx="30" fill="#fff" stroke="${INK}" stroke-width="8"/>${arm(-70,P.arm[0])}${arm(70,P.arm[1])}
+   <g transform="translate(0 -330)"><rect x="-90" y="-80" width="180" height="150" rx="60" fill="${INK}"/>${eye(-35)}${eye(35)}
+   <path d="M0 -80 L 0 -120" stroke="${INK}" stroke-width="7"/><circle cx="0" cy="-128" r="14" fill="${YEL}" stroke="${INK}" stroke-width="5"/></g></g>`;}
+const POSES={stand:{},point:{arm:[-30,100]},cheer:{arm:[-150,150],eyes:'happy',y:-40}};
+
+/* ---------- SAHNE (zamanlar seslendirmedeki kelimelere göre) ---------- */
+// Örnek metin: "İlk videon için tek bir fikir yeter. (0-2.6) Gerisini Claude çiziyor. (3.0-5.2)"
+const ground=G();add(ground,rc.line(60,1520,1020,1522,O({strokeWidth:5})));draw(ground,0,.3);
+const card=G();add(card,rc.rectangle(130,320,820,560,O({fill:'#fff',fillStyle:'solid'})));
+add(card,rc.rectangle(450,300,180,44,O({fill:YEL,fillStyle:'solid',stroke:'none'})));draw(card,.2,.5);
+const t1=txt(S,'tek bir fikir',540,520,110,INK,'middle');write(t1,.9,.6);   // "fikir" kelimesi ~0.9 sn
+const t2=txt(S,'yeter.',540,680,130,ACC,'middle');write(t2,1.8,.4);
+const bulb=G();add(bulb,rc.circle(540,1000,170,O({fill:YEL,fillStyle:'solid'})));add(bulb,rc.rectangle(505,1080,70,50,O({fill:'#fff',fillStyle:'solid'})));pop(bulb,3.4); // "Claude"
+const chr=G();
+const KEYS=[[0,'stand'],[1.0,'point'],[3.4,'cheer']]; // [saniye, poz]
+tl.set({},{},6);
+window.seek=t=>{tl.seek(t,false);let k='stand';KEYS.forEach(([s,n])=>{if(t>=s)k=n;});
+  chr.innerHTML=`<g transform="translate(250 1520) scale(.9)">${bot(POSES[k])}</g>`;};  // süslü parantez şart: değer döndürmesin
+window.seek(0);window.ready=true;})();
+</script></body></html>
